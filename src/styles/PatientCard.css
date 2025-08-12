@@ -144,7 +144,7 @@
     background-color: #ffeaea;
 }
 
-/* Remove the old time positioning since it's now inline */
+/* Remove the old time positioning since it's now inline (test) */
 
 /* Remove all hardcoded status color classes - colors now come from database/statusService */
 /* These are kept only for backward compatibility in case of fallback scenarios */
